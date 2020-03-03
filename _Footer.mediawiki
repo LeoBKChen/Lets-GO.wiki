@@ -1,4 +1,4 @@
-#隊員 Member
+##隊員 Member
 |欄位	|說明	|DB Colume Name	DB Colume Type	備註
 |姓名	|	name	text	
 |UID	|對應報名系統	uid	int	PRIMARY INDEX
