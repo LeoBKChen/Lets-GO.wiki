@@ -8,7 +8,7 @@
 | GPS 經度 |          | position_e      | double        |             |
 | GPS 緯度 |          | position_n      | double        |             |
 
-
+45645646
 ## 生成行程限制
 | 欄位名稱  |   說明   | DB Colume Name | DB Colume Type |    備註   |
 | -------- | -------- |    --------    |  --------      |  -------- |
