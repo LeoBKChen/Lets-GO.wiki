@@ -1,12 +1,12 @@
-## 註冊
-| 動作        | API路徑           | Method  | 傳入參數  | 傳回參數  |
-| ----------- |:-----------------:|
+## 會員
+ 動作  | API路徑  | Method  | 傳入參數  | 傳回參數  
+---|---|---|---|---
+註冊|120.114.134.100/register|GET|nkname,realname,account,password,email,phone,birthday|true(註冊成功)
+false(註冊失敗)
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+
+
 
 
 
