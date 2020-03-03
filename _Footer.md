@@ -3,6 +3,8 @@
 ---|---|---|---|---
 註冊|120.114.134.100/register|GET|nkname,realname,account,password,email,phone,birthday|true(註冊成功)
 false(已被使用)
+登入|120.114.134.100/loginmember|GET|account,password|success:true(登入成功)
+success:false(登入失敗)
 
 
 
